@@ -23,7 +23,7 @@ cmake --build .
 
 You can build this projects without cmake.
 
-Command example:
+Command example on linux:
 
 g++ -std=c++20 -fopenmp main.cpp -o heat_diffusion -lSDL3 ./heat_diffusion
 
